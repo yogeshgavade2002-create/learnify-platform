@@ -1,5 +1,4 @@
-<style>
-        * {
+ * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -403,4 +402,3 @@
             border-radius: 4px;
             transition: width 2s ease;
         }
-    </style>
